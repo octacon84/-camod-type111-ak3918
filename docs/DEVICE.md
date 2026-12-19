@@ -45,6 +45,32 @@ shasum -a 256 camod-ak3918-0f986524-arm-libraries.zip
 The archive is an integration bundle. Stop after the compatibility and
 checksum checks until an install procedure for your exact device is available.
 
+## Prepare application and rollback files offline
+
+Service technicians can prepare both file sets on their computer with Python 3.10
+or newer. Use this checkout and obtain the exact vendor application archive
+`ak_202610081659.tar` separately. The preparer checks the archive and application
+hashes, the CAMOD library archive, and both launcher scripts.
+
+Windows PowerShell:
+
+```powershell
+py -3 release/prepare.py --original "C:/path/to/ak_202610081659.tar" --out camod-stage
+```
+
+macOS Terminal:
+
+```sh
+python3 release/prepare.py --original "/path/to/ak_202610081659.tar" --out camod-stage
+```
+
+The output directory must be new. It will contain `application` and `rollback`
+folders and a SHA-256 manifest for each. Preparation was verified on Windows
+against the application and rollback files previously used in device testing.
+This preparer runs locally and performs no upload. The folders are intended
+for a technician using a verified service procedure. Keep the staged folders
+private because they include the original vendor application.
+
 ## Installation and rollback status
 
 In the inspected stock firmware, the web interface has an online vendor

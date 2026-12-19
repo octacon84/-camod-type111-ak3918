@@ -1,0 +1,64 @@
+#!/bin/sh
+# CAMOD quiet profile. No capture, command service, or periodic helper.
+PATH=/bin:/usr/bin:/sbin:/usr/sbin
+export PATH
+unset LD_PRELOAD
+exec >/dev/null 2>&1
+APP=/usr/data/lib/app/sdDongle
+CFG=/usr/data/camod
+check() { v=$(md5sum "$2" 2>/dev/null) || return 1; [ "${v%% *}" = "$1" ]; }
+stock() {
+    unset LD_PRELOAD
+    if check 072a49a35ef94668f379f65b9fd39a7c "$APP"; then exec chrt -f 50 "$APP" "$@"; fi
+    unset LD_LIBRARY_PATH
+    exec chrt -f 50 /usr/bin/sdDongle "$@"
+}
+case "$(getprop sys.system.version)" in 20260813091900CA|20260813091900CAMOD) ;; *) stock "$@" ;; esac
+check 61063f911f819419e1760f963ac7f030 /usr/bin/sdDongle || { unset LD_LIBRARY_PATH; exec chrt -f 50 /usr/bin/sdDongle "$@"; }
+check 8493dd6ee02b5ac87be9f196b952f6e5 /usr/bin/sdsdk || { unset LD_LIBRARY_PATH; exec chrt -f 50 /usr/bin/sdDongle "$@"; }
+check 26c85395bfe5ca55b756a261ec34d2fa /etc/init.d/S04carplay_init || { unset LD_LIBRARY_PATH; exec chrt -f 50 /usr/bin/sdDongle "$@"; }
+check 072a49a35ef94668f379f65b9fd39a7c "$APP" || stock "$@"
+check e5bc7bf7f713ee7de1f28e7050295209 /tmp/lib/native111.so || stock "$@"
+check 1a086a2d82a1449dbe908359a86adc21 /tmp/lib/huinfo.so || stock "$@"
+check 58ced6a9d1ff0f18b808a5859594cb78 /usr/lib/libSdCommon.so || stock "$@"
+check 19b92fb6f56a7837eeb271a68207722e /usr/lib/libSdUtils.so || stock "$@"
+[ ! -L "$CFG" ] && [ ! -L /usr/data/diag ] || stock "$@"
+mkdir -p "$CFG" /usr/data/diag || stock "$@"
+# Remove only obsolete command receipts from earlier author builds after boot.
+for p in /usr/data/log/type111_*.txt /usr/data/log/type111_cmd_*.out /usr/data/log/camod_boot_debug_0_1_2_3_4.txt; do
+    if [ -f "$p" ] && [ ! -L "$p" ]; then rm -f "$p"; fi
+done
+if [ ! -e "$CFG/showui.before" ]; then
+    old=$(getprop persist.sys.cp.showui)
+    case "$old" in 0|1) printf '%s\n' "$old" > "$CFG/showui.before" ;; esac
+fi
+for feature in observe f1 setupfeat rev110 type111 hu111 alt111 keepdisp; do
+    [ ! -e "/usr/data/diag/$feature.on" ] || stock "$@"
+done
+# Current operational flags only. The libraries do not create journals.
+for n in hu111.native.events bridge111.native.events control111.native.events; do
+    [ ! -L /usr/data/diag/$n ] || stock "$@"
+    rm -f /usr/data/diag/$n || stock "$@"
+done
+for n in huinfo hu111.native bridge111.native; do
+    p=/usr/data/diag/$n.on
+    [ ! -L "$p" ] || stock "$@"
+    (umask 077; : > "$p") || stock "$@"
+done
+setprop persist.sys.cp.showui 1
+[ "$(getprop persist.sys.cp.showui)" = 1 ] || stock "$@"
+printf '%s\n' '0f986524' > "$CFG/build"
+# The stock CGI reads /etc/config.ini, not sys.system.version.
+# A RAM-backed bind mount labels this boot; the read-only firmware is unchanged.
+check ae802f130c40ecdd4b61b8e09b70c4cb /etc/config.ini || stock "$@"
+LABEL=/tmp/camod-config.ini
+[ ! -L "$LABEL" ] || stock "$@"
+sed 's/^version=20260813091900CA$/version=20260813091900CAMOD/' /etc/config.ini > "$LABEL" || stock "$@"
+mount -o bind "$LABEL" /etc/config.ini || stock "$@"
+setprop sys.system.version 20260813091900CAMOD
+sync
+exec chrt -f 50 /bin/sh -c '
+    target=$1
+    shift
+    LD_PRELOAD=/tmp/lib/huinfo.so:/tmp/lib/native111.so exec "$target" "$@"
+' CAMOD "$APP" "$@"
