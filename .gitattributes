@@ -1,0 +1,3 @@
+# Preserve byte-for-byte build inputs across platforms.
+native/** -text
+release/*.zip binary

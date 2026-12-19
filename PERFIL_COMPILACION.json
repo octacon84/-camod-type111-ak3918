@@ -1,0 +1,168 @@
+{
+  "profile": "CAMOD_QUIET",
+  "build_tag": "0f986524",
+  "vehicle_confirmed_source_base": "db40f283",
+  "sources": {
+    "native111.so": [
+      "observe.c",
+      "modesdbg.c",
+      "f1_probe.c",
+      "setup_features.c",
+      "rev110.c",
+      "type111_arm.c",
+      "service111.c",
+      "relay111.c",
+      "hook111.c",
+      "chacha64.c",
+      "aes128ctr.c",
+      "io111.c",
+      "plan111.c",
+      "setup111.c",
+      "phone111.c",
+      "keepdisp.c"
+    ],
+    "huinfo.so": [
+      "huinfo.c",
+      "altinfo.c"
+    ]
+  },
+  "flags": [
+    "-target",
+    "arm-linux-musleabi",
+    "-mcpu=arm926ej_s",
+    "-mfloat-abi=soft",
+    "-shared",
+    "-fPIC",
+    "-nostdlib",
+    "-O2",
+    "-g0",
+    "-Wall",
+    "-Wextra",
+    "-fno-stack-protector",
+    "-fno-builtin",
+    "-fno-unwind-tables",
+    "-DNO_CLOSE_HOOK",
+    "-DNO_S111_REWRITE",
+    "-DNO_CAR111_BENCH",
+    "-DNO_ALT111_SETUP",
+    "-DREV110_REQUIRE_ON",
+    "-Wl,--hash-style=both",
+    "-DTYPE111_QUIET=1"
+  ],
+  "changes": [
+    {
+      "file": "observe.c",
+      "before_sha256": "939ed4a8bcb894d6056ff37858edf8aeda2319e5b052237cd0054d4981c3f753",
+      "after_sha256": "1f996698d4280839dd0c454bd28de8030765e8419fea64b3b3430fe8cc261841"
+    },
+    {
+      "file": "f1_probe.c",
+      "before_sha256": "55e4f8d78105b696fa741a311b459bf0d9854192501d9f3fcf04ffb4b305a262",
+      "after_sha256": "dfbe7a879fd0409646ed3f85bc84b962bbbde74f82c1e471095ab1d8e2319852"
+    },
+    {
+      "file": "setup_features.c",
+      "before_sha256": "044475a125870cac85ec5f1e7fc981647d056380ea7e261844b24bfe41e4cdf6",
+      "after_sha256": "0634d5795d6f526419d101d2bc2a68c43d1d251fe9cbb3a30047cf88860c3cf7"
+    },
+    {
+      "file": "rev110.c",
+      "before_sha256": "47f8a768c8374abac903a51548576c72f21b44a999b33983a3c1235489d4c33f",
+      "after_sha256": "92786d1e6efe6adc95ff1b72e5e0c14996ad21942389263f2ce46edc64541445"
+    },
+    {
+      "file": "type111_arm.c",
+      "before_sha256": "7ed336c8dbb36542e2b6dc4cb01fe4778b68d77e7e116690807571354b97cf18",
+      "after_sha256": "70a8f2e91bb6476174d1408ab24eb0b980621e69f35f3f5ebc39a1b262c04501"
+    },
+    {
+      "file": "keepdisp.c",
+      "before_sha256": "d3ae917369b3bc7ccfba34aab0581e1aae85d39f8b99480f0de3abf5143a38f4",
+      "after_sha256": "688fec940ef1552fd1c7a0e70952c182516f1544944f807b6d6c8c46c6b12a97"
+    },
+    {
+      "file": "huinfo.c",
+      "before_sha256": "a6a787dc18629444eb489b8c87460d677977672261a9630dd6f32d397804614c",
+      "after_sha256": "341b89a8943098e7c0da77c9aacf63649ee8ec090a0566cb5e9fa9ab5a87f995"
+    },
+    {
+      "file": "hu_native111.h",
+      "before_sha256": "9e51de27e86bb78a7cc460a9578d3c8ba94703a50c84029b261ed2767a771106",
+      "after_sha256": "41c1777a66c75fd581a30d3eb3b1d0f5d75e05dffa3bab5bd5920430542788de"
+    },
+    {
+      "file": "bridge_native111.h",
+      "before_sha256": "4b2d7813bfecba8ae09fa723f9c7ee5dfa9fca5657681fb3d394a636e1cf962c",
+      "after_sha256": "7fa2399629f0ce3b50817294fcd1ec0860fc127567476ef6ad16a6154f8a0b98"
+    },
+    {
+      "file": "control_native111.h",
+      "before_sha256": "1d638a3c3ab72d24f2f3a2ec4dae4c24e04b6f77b0a77669ddb68a0c569782d9",
+      "after_sha256": "411e9ae385c0061accce5f585b8c1f4525f4961b11edf4ae60bd2fab19f0fa26"
+    }
+  ],
+  "unchanged_media_protocol_and_crypto": {
+    "service111.c": "d5981de738117eca613cd3562107cb32cede6be440795e132266386273b70533",
+    "relay111.c": "73070c2ee041a0af82ab98999273fb78454f41cebcf9db22907a18b22e196bdd",
+    "phone111.c": "b19751b8fcbeb5e8bdf13d04a42799835b4fe4090a5fd60b551ede61673703d1",
+    "io111.c": "37d6c8773c5756e55df68452c1c536b3d789436b6b5d491f5696818bc05150eb",
+    "plan111.c": "e802c411e4bab3bd187940cfa48e8d8576eccea38d90451279b6d4bef477c6ce",
+    "setup111.c": "827a2550135d46ec172dbc5a053a4f1204c293c136e785b56fa3c0d96c285efe",
+    "hook111.c": "99b357d9389abfb3a02d5f842a5ef0329ea6151158f54fc6b87768fa7b328063",
+    "chacha64.c": "a42255115d48e58b8c254e3c14d09c3aa2883e79c5c187b0b23515e760a8cdf3",
+    "aes128ctr.c": "2556b8dbaaaa779fdc3bed82eb562b36d023aa6a3b81e493b29c73f375567db7",
+    "altinfo.c": "6091f2bec219d5c5dbc4f95eec02834497d558bb05ca8e118cc7ec4a1cb1b9c0"
+  },
+  "input_sha256": {
+    "aes128ctr.c": "2556b8dbaaaa779fdc3bed82eb562b36d023aa6a3b81e493b29c73f375567db7",
+    "aes128ctr.h": "757b4d56cc17d89b01c112cba0a5674575754740faaa0b0fdc861dad592ea4b7",
+    "altinfo.c": "6091f2bec219d5c5dbc4f95eec02834497d558bb05ca8e118cc7ec4a1cb1b9c0",
+    "altinfo.h": "f789ab61913e6483cc38e1be8c583d78d6ded5a9747bb89e1fddde52b0b06dfa",
+    "bridge_native111.h": "7fa2399629f0ce3b50817294fcd1ec0860fc127567476ef6ad16a6154f8a0b98",
+    "build.sh": "75238f0aec7a5015c2f87f0b8442e2a77e5dde3bcf7a81d753822598b5d7074c",
+    "build_prod.py": "6c872fce67ff42f154c9a0d2beb49b374bccac0f6b22f2b0763f9dada891c375",
+    "build_prod.sh": "7ba0dcaaf26513c98e6818034774c54e54b8ffa487b4e114a5ceeb9a355f4a03",
+    "chacha64.c": "a42255115d48e58b8c254e3c14d09c3aa2883e79c5c187b0b23515e760a8cdf3",
+    "chacha64.h": "aaf5fec6cdd03d5e79699dced260bd80a6ce80d346d564342020904e155df657",
+    "control111_wire.h": "db2e2b17829fa2b3500741cea14dd32e6f5950e3f6b9f80447fe0e76c94d619c",
+    "control_native111.h": "411e9ae385c0061accce5f585b8c1f4525f4961b11edf4ae60bd2fab19f0fa26",
+    "elf111.py": "66b85ebf28378fa935a1b94c6b250438ae9fa5c53d0269492a0f2f8ba90ae347",
+    "f1_probe.c": "dfbe7a879fd0409646ed3f85bc84b962bbbde74f82c1e471095ab1d8e2319852",
+    "hook111.c": "99b357d9389abfb3a02d5f842a5ef0329ea6151158f54fc6b87768fa7b328063",
+    "hook111.h": "977fa7a045dc6927df8d7289e88b9c330ef4603ec9fd175cf74ac8269e08eef6",
+    "hu_native111.h": "41c1777a66c75fd581a30d3eb3b1d0f5d75e05dffa3bab5bd5920430542788de",
+    "huinfo.c": "341b89a8943098e7c0da77c9aacf63649ee8ec090a0566cb5e9fa9ab5a87f995",
+    "io111.c": "37d6c8773c5756e55df68452c1c536b3d789436b6b5d491f5696818bc05150eb",
+    "io111.h": "ac8c2100e08711c53f0fb5ba05af12adb0bacb1662942439a1c88cd2acde7422",
+    "keepdisp.c": "688fec940ef1552fd1c7a0e70952c182516f1544944f807b6d6c8c46c6b12a97",
+    "logcap.h": "50aea4b112f4771922c0f39c378c03a4104e4460cea3723fa563e204dfd54488",
+    "modesdbg.c": "7696ce6dfc1c8063b6d04358fedce6d7670047d069ad198523b787b3d455310e",
+    "nativeinfo111.h": "f435702f1b6fa66f95fb21277136812b314388a25901be8738fa6cf621a6f6c5",
+    "observe.c": "1f996698d4280839dd0c454bd28de8030765e8419fea64b3b3430fe8cc261841",
+    "phone111.c": "b19751b8fcbeb5e8bdf13d04a42799835b4fe4090a5fd60b551ede61673703d1",
+    "plan111.c": "e802c411e4bab3bd187940cfa48e8d8576eccea38d90451279b6d4bef477c6ce",
+    "plan111.h": "6a69142dfdf93250c01540a2d249b3f24bfb5d79d10ef8f28987bc438541e7bf",
+    "relay111.c": "73070c2ee041a0af82ab98999273fb78454f41cebcf9db22907a18b22e196bdd",
+    "relay111.h": "10b12861a5bc2fa8111e41bdbd3c1772aef242e64e27f32400433b0741148865",
+    "rev110.c": "92786d1e6efe6adc95ff1b72e5e0c14996ad21942389263f2ce46edc64541445",
+    "service111.c": "d5981de738117eca613cd3562107cb32cede6be440795e132266386273b70533",
+    "service111.h": "05c78fc8df9d35de9a8324ae6adae18fba4f35455c17d4cd26c83f095728abe6",
+    "setup111.c": "827a2550135d46ec172dbc5a053a4f1204c293c136e785b56fa3c0d96c285efe",
+    "setup_features.c": "0634d5795d6f526419d101d2bc2a68c43d1d251fe9cbb3a30047cf88860c3cf7",
+    "type111_arm.c": "70a8f2e91bb6476174d1408ab24eb0b980621e69f35f3f5ebc39a1b262c04501",
+    "verify_anchors.py": "ef578632873213e6d95f95147637105572ab43b51309853e3403c323cd2aacc3",
+    "verify_prod.py": "c8a9fe39ced0a5f2109d79f8f22a4d7c50c9eb49ac369b33c074e9c7adc98077"
+  },
+  "reproducible": true,
+  "ELF_pairs_verified": true,
+  "functional_hook_count": 12,
+  "vehicle_test_this_quiet_profile": false,
+  "artifacts": {
+    "native111.so": "53187ef74492e1892536b36e52945ad2d8aaa57da226453ae6db37434db69077",
+    "native111.dbg.so": "c0a4f100007bbd9e1140e21248bbd72bab3407794edbe46250d523e5df9e68ec",
+    "huinfo.so": "35570b58ce327ba911ac40e023c27ee3b1b160797a3c1c5eb3fdd796c11b8f79",
+    "huinfo.dbg.so": "1da10c5348f5d43476842a68e2ef62b876d6d82276793917dbdaed2efffd30b3"
+  },
+  "zig_version": "0.16.0",
+  "note": "Build with flags listed here, including TYPE111_QUIET=1; sources only, no personal backups or test captures."
+}
