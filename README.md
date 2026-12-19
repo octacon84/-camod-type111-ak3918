@@ -24,12 +24,11 @@ were verified on the physical dongle from Windows. An in-car test of
 `0f986524` and an installation test from macOS are pending.
 
 - [Build and verify the libraries](docs/BUILD.md)
-- [Check compatibility and prepare for vehicle testing](docs/DEVICE.md)
+- [Installation status, compatibility and recovery for Windows and macOS](docs/DEVICE.md)
 
-The GitHub release assets contain the two ARM libraries and a checksum file.
-They are components for integration by a supported deployment method.
-A public installation and recovery workflow still needs validation. OEM
-firmware, OEM application files and private test data are excluded.
+**Public installation is pending.** The [release folder](release/) contains two
+ARM libraries and their checksum for integration. See the [device guide](docs/DEVICE.md)
+for compatibility checks, download verification and the current rollback status.
 
 CAMOD is distributed under the [GNU General Public License, version 3](LICENSE).
 The corresponding source and build instructions are included in this repository.
