@@ -2,7 +2,7 @@
   "product": "CAMOD",
   "build": "0f986524",
   "vehicle_confirmed_source_base": "db40f283",
-  "quiet_profile_vehicle_verified": false,
+  "quiet_profile_vehicle_verified": true,
   "required_system_version": "20260813091900CA",
   "required_protocol_version": "20260723224010",
   "required_platform": "AK3918AN",
@@ -21,5 +21,17 @@
     "sdDongle": "3530b3337312b8f3fcadd780bd9e60bf99eb7ff042d57372700bd7cf56fd53d3",
     "uninstall.sh": "6bd2d9ecc8302ef3a9337d87fab6be8f432527a5cb54a4f198c59f70845e8786"
   },
-  "original_archive_sha256": "a4ee31452833cc38cf4a3839adaa75b9b34fd0a9d2ed006e0c9b34ae7539dba3"
+  "original_archive_sha256": "a4ee31452833cc38cf4a3839adaa75b9b34fd0a9d2ed006e0c9b34ae7539dba3",
+  "vehicle_validation": {
+    "build": "0f986524",
+    "visible_version": "20260813091900CAMOD",
+    "profile": "CAMOD_QUIET",
+    "result": "Owner-confirmed working perfectly in the car",
+    "source": "Direct confirmation by the device owner in the project conversation",
+    "vehicle": "SEAT Leon Mk3",
+    "head_unit": "MIB2 High Harman",
+    "cluster": "Virtual Cockpit",
+    "duration_specified": false,
+    "macOS_installation_tested": false
+  }
 }

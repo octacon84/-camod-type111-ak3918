@@ -146,7 +146,8 @@ The original Windows installer passed 13 simulated tests. The plain-basename
 transport has been verified for upload, removal, installation and persistent
 CAMOD activation on the development dongle from Windows. The bundled
 application and libraries are identical to the earlier verified build.
-macOS installation remains untested. In-car validation of the quiet build
-`0f986524` remains pending. See the [vehicle checks](../docs/DEVICE.md).
+The owner confirms that quiet build `0f986524` works perfectly in their SEAT
+Leon Mk3 with MIB2 High Harman and Virtual Cockpit. macOS installation remains
+untested. See the [vehicle checks](../docs/DEVICE.md).
 
 Keep `camod-installer`, its cache, result files and device backups private.

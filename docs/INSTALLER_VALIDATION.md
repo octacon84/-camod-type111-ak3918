@@ -12,10 +12,13 @@ The transport uses the same multipart basename format as the stock HTML client.
 | Additional restart | CAMOD retained on the following boot |
 | Public installer assembly | Client, payload and both packages byte-identical to device-tested candidate |
 | macOS execution | Pending |
-| Quiet profile in-car test | Pending |
+| Quiet profile `0f986524` in the car | Owner-confirmed working perfectly in SEAT Leon Mk3, MIB2 High Harman and Virtual Cockpit |
 
 The validated package was 1,351,680 bytes with SHA-256
 `b3e8af050320c30378da3aa25cd058dd5878af7bab3b1014ce80c551305366c1`.
 The device was left running CAMOD. Daybreak and partition flashing were unused.
-These boot tests establish update and rollback behavior. Vehicle display and
-audio behavior require separate in-car validation of this quiet profile.
+The owner subsequently confirmed that the same quiet build `0f986524` has
+already been tested in their car and works perfectly. This records the owner's
+real-world result alongside the installer and boot checks. No new binaries
+were introduced by the installation and rollback test. Test duration and
+coverage across other vehicles were not specified.

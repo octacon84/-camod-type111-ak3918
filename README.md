@@ -17,11 +17,14 @@ The development vehicle was a SEAT Leon Mk3 with MIB2 High Harman and Virtual Co
 development. The system version shown on your dongle identifies the firmware
 base. Check both the system and protocol versions when assessing compatibility.
 
-The user confirmed the Type111 base build `db40f283` in the car. Build
-`0f986524` disables CAMOD diagnostics and retains the Type111 protocol and media
-logic from that base. Installation, removal, reinstallation and persistence
-were verified on the physical dongle from Windows. An in-car test of
-`0f986524` and an installation test from macOS are pending.
+The owner has tested CAMOD build `0f986524` in their SEAT Leon Mk3 with MIB2
+High Harman and Virtual Cockpit and reports that it works perfectly in the car.
+This is the quiet profile, with CAMOD diagnostic capture and continuous logging
+disabled. The same application and library binaries were retained through the
+subsequent installer validation. Installation, removal, reinstallation and
+persistence were verified on the physical dongle from Windows. Installation
+from macOS remains untested. The owner's report covers their own vehicle and
+setup.
 
 - [Build and verify the libraries](docs/BUILD.md)
 - [Install or remove CAMOD on Windows and macOS](installer/README.md)

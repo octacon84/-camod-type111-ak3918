@@ -1,0 +1,12 @@
+{
+  "build": "0f986524",
+  "visible_version": "20260813091900CAMOD",
+  "profile": "CAMOD_QUIET",
+  "result": "Owner-confirmed working perfectly in the car",
+  "source": "Direct confirmation by the device owner in the project conversation",
+  "vehicle": "SEAT Leon Mk3",
+  "head_unit": "MIB2 High Harman",
+  "cluster": "Virtual Cockpit",
+  "duration_specified": false,
+  "macOS_installation_tested": false
+}

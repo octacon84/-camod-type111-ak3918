@@ -156,7 +156,7 @@
   "reproducible": true,
   "ELF_pairs_verified": true,
   "functional_hook_count": 12,
-  "vehicle_test_this_quiet_profile": false,
+  "vehicle_test_this_quiet_profile": true,
   "artifacts": {
     "native111.so": "53187ef74492e1892536b36e52945ad2d8aaa57da226453ae6db37434db69077",
     "native111.dbg.so": "c0a4f100007bbd9e1140e21248bbd72bab3407794edbe46250d523e5df9e68ec",
@@ -164,5 +164,17 @@
     "huinfo.dbg.so": "1da10c5348f5d43476842a68e2ef62b876d6d82276793917dbdaed2efffd30b3"
   },
   "zig_version": "0.16.0",
-  "note": "Build with flags listed here, including TYPE111_QUIET=1; sources only, no personal backups or test captures."
+  "note": "Build with flags listed here, including TYPE111_QUIET=1; sources only, no personal backups or test captures.",
+  "vehicle_validation": {
+    "build": "0f986524",
+    "visible_version": "20260813091900CAMOD",
+    "profile": "CAMOD_QUIET",
+    "result": "Owner-confirmed working perfectly in the car",
+    "source": "Direct confirmation by the device owner in the project conversation",
+    "vehicle": "SEAT Leon Mk3",
+    "head_unit": "MIB2 High Harman",
+    "cluster": "Virtual Cockpit",
+    "duration_specified": false,
+    "macOS_installation_tested": false
+  }
 }

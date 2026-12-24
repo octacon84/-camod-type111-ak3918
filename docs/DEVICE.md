@@ -1,7 +1,8 @@
 # Installation status, compatibility and recovery
 
-**CAMOD 0f986524 is available as source and ARM integration libraries. A public
-installation and rollback procedure is still pending.**
+**CAMOD `0f986524` is owner-confirmed working perfectly in the development
+vehicle. The public installation and rollback procedure has been verified
+on the development dongle from Windows.**
 
 ## Check your dongle from Windows or macOS
 
@@ -97,7 +98,9 @@ Follow the [installation and removal guide](../installer/README.md). It
 explains how to assemble the installer locally from this repository and the
 separately obtained, checksum-verified vendor archive. The assembled files
 and complete install/removal packages match the device-tested candidate.
-macOS execution and in-car testing of the quiet build remain pending.
+The owner confirms that this same quiet build works perfectly in their SEAT
+Leon Mk3 with MIB2 High Harman and Virtual Cockpit. macOS execution remains
+untested.
 
 ## Vehicle checks after a verified deployment
 
