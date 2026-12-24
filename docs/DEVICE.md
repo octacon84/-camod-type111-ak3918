@@ -73,17 +73,23 @@ private because they include the original vendor application.
 
 ## Installation and rollback status
 
-In the inspected stock firmware, the web interface has an online vendor
-update flow and its local file picker is disabled. A vendor-supported route
-for deploying CAMOD on this firmware has yet to be verified. Treat an online
-update offer as a vendor update. Its filename alone cannot establish that it
-preserves the firmware base required by CAMOD.
+The inspected stock web client uploads update data using plain file basenames.
+A candidate client now uses that same upload format. Its 13 simulated installer
+tests pass. An additional multipart test verifies basename-only requests and
+rejection of path components before any request.
 
-A public deployment procedure requires both a supported way to install the
-modified application and a tested way to restore the matching stock
-application. If you have an official service manual or recovery package for
-this exact model, share its public source and model details in a GitHub issue.
-Keep device identifiers, passwords and pairing data private.
+An upload-only test on the development dongle transferred the complete
+1,351,680-byte application package and received a successful integrity
+confirmation. Its SHA-256 was
+`b3e8af050320c30378da3aa25cd058dd5878af7bab3b1014ce80c551305366c1`.
+The device retained `20260813091900CAMOD`, its protocol version and its boot
+marker after the transfer. Applying the package and rebooting were outside the
+scope of this test.
+
+The plain-name transport has therefore passed a real transfer test.
+Installation and rollback through this transport still need device validation.
+The candidate installer remains unpublished while those checks are pending.
+Vendor online updates remain separate from this modified application package.
 
 ## Vehicle checks after a verified deployment
 
