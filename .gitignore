@@ -7,3 +7,6 @@ build-camod/
 /camod-installer/
 **/cache/
 **/RESULTADO.json
+
+# Separately downloaded vendor archive
+/ak_202610081659.tar
