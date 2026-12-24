@@ -30,8 +30,8 @@ were verified on the physical dongle from Windows. An in-car test of
 The [installer guide](installer/README.md) provides preparation, installation and
 removal commands. The client uses the stock updater's plain-basename format.
 This transport passed real removal, installation and persistence tests on the
-development dongle from Windows. Supply the verified vendor application archive
-separately when preparing the installer. The [release folder](release/) contains
+development dongle from Windows. Use the [verified vendor download instructions](installer/README.md#get-the-original-vendor-archive)
+to obtain the required application archive before preparing the installer. The [release folder](release/) contains
 the CAMOD libraries and their checksum.
 
 CAMOD is distributed under the [GNU General Public License, version 3](LICENSE).
