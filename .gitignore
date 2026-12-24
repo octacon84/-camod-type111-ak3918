@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 build-camod/
 .DS_Store
+
+# Prepared installer contains vendor files and local results.
+/camod-installer/
+**/cache/
+**/RESULTADO.json

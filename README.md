@@ -24,11 +24,15 @@ were verified on the physical dongle from Windows. An in-car test of
 `0f986524` and an installation test from macOS are pending.
 
 - [Build and verify the libraries](docs/BUILD.md)
-- [Installation status, compatibility and recovery for Windows and macOS](docs/DEVICE.md)
+- [Install or remove CAMOD on Windows and macOS](installer/README.md)
+- [Compatibility and vehicle checks](docs/DEVICE.md)
 
-**Public installation is pending.** The [release folder](release/) contains two
-ARM libraries and their checksum for integration. See the [device guide](docs/DEVICE.md)
-for compatibility checks, download verification and the current rollback status.
+The [installer guide](installer/README.md) provides preparation, installation and
+removal commands. The client uses the stock updater's plain-basename format.
+This transport passed real removal, installation and persistence tests on the
+development dongle from Windows. Supply the verified vendor application archive
+separately when preparing the installer. The [release folder](release/) contains
+the CAMOD libraries and their checksum.
 
 CAMOD is distributed under the [GNU General Public License, version 3](LICENSE).
 The corresponding source and build instructions are included in this repository.

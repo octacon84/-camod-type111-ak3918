@@ -1,0 +1,25 @@
+{
+  "product": "CAMOD",
+  "build": "0f986524",
+  "vehicle_confirmed_source_base": "db40f283",
+  "quiet_profile_vehicle_verified": false,
+  "required_system_version": "20260813091900CA",
+  "required_protocol_version": "20260723224010",
+  "required_platform": "AK3918AN",
+  "required_custom": "suding",
+  "runtime_root_md5": {
+    "/usr/bin/sdDongle": "61063f911f819419e1760f963ac7f030",
+    "/usr/bin/sdsdk": "8493dd6ee02b5ac87be9f196b952f6e5",
+    "/etc/init.d/S04carplay_init": "26c85395bfe5ca55b756a261ec34d2fa",
+    "/usr/lib/libSdCommon.so": "58ced6a9d1ff0f18b808a5859594cb78",
+    "/usr/lib/libSdUtils.so": "19b92fb6f56a7837eeb271a68207722e",
+    "/etc/config.ini": "ae802f130c40ecdd4b61b8e09b70c4cb"
+  },
+  "payload_sha256": {
+    "huinfo.so": "35570b58ce327ba911ac40e023c27ee3b1b160797a3c1c5eb3fdd796c11b8f79",
+    "native111.so": "53187ef74492e1892536b36e52945ad2d8aaa57da226453ae6db37434db69077",
+    "sdDongle": "3530b3337312b8f3fcadd780bd9e60bf99eb7ff042d57372700bd7cf56fd53d3",
+    "uninstall.sh": "6bd2d9ecc8302ef3a9337d87fab6be8f432527a5cb54a4f198c59f70845e8786"
+  },
+  "original_archive_sha256": "a4ee31452833cc38cf4a3839adaa75b9b34fd0a9d2ed006e0c9b34ae7539dba3"
+}

@@ -42,8 +42,8 @@ On macOS Terminal:
 shasum -a 256 camod-ak3918-0f986524-arm-libraries.zip
 ```
 
-The archive is an integration bundle. Stop after the compatibility and
-checksum checks until an install procedure for your exact device is available.
+The archive contains the libraries used by the installer. Continue with the
+[installation guide](../installer/README.md) after checking compatibility.
 
 ## Prepare application and rollback files offline
 
@@ -86,10 +86,18 @@ The device retained `20260813091900CAMOD`, its protocol version and its boot
 marker after the transfer. Applying the package and rebooting were outside the
 scope of this test.
 
-The plain-name transport has therefore passed a real transfer test.
-Installation and rollback through this transport still need device validation.
-The candidate installer remains unpublished while those checks are pending.
-Vendor online updates remain separate from this modified application package.
+The plain-basename client subsequently passed a complete removal and
+installation cycle on the development dongle from Windows. Removal restored
+`20260813091900CA` on a new boot. Installation restored
+`20260813091900CAMOD` on another new boot. An additional reboot confirmed
+persistent CAMOD activation. The application and libraries match the earlier
+verified build byte for byte.
+
+Follow the [installation and removal guide](../installer/README.md). It
+explains how to assemble the installer locally from this repository and the
+separately obtained, checksum-verified vendor archive. The assembled files
+and complete install/removal packages match the device-tested candidate.
+macOS execution and in-car testing of the quiet build remain pending.
 
 ## Vehicle checks after a verified deployment
 
